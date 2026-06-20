@@ -1,0 +1,13 @@
+execute as @e[type=minecraft:sulfur_cube] at @s if data entity @s equipment.body{id:"minecraft:honeycomb_block"} run function cubend:interaction/honeycomb_block with entity @s equipment.body
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-1 ~ lime_wool if data entity @s equipment.body{id:"minecraft:lime_wool"} run function cubend:interaction/lime_wool
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-3 ~ orange_wool if data entity @s equipment.body{id:"minecraft:orange_wool"} run function cubend:interaction/orange_wool
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-4 ~ orange_wool if data entity @s equipment.body{id:"minecraft:orange_wool"} run function cubend:interaction/orange_wool
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-5 ~ orange_wool if data entity @s equipment.body{id:"minecraft:orange_wool"} run function cubend:interaction/orange_wool
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-1 ~ #cubend:setblock_air if data entity @s equipment.body{id:"minecraft:netherite_block"} run function cubend:interaction/netherite_block
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-1 ~ red_mushroom_block if data entity @s equipment.body{id:"minecraft:red_mushroom_block"} run function cubend:interaction/red_mushroom
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-1 ~ mushroom_stem if data entity @s equipment.body{id:"minecraft:red_mushroom_block"} run function cubend:interaction/white_mushroom
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-1 ~ air if data entity @s equipment.body{id:"minecraft:moss_block"} run function cubend:interaction/moss_block
+execute as @e[type=minecraft:sulfur_cube] at @s if block ~ ~-1 ~ resin_block if data entity @s equipment.body{id:"minecraft:resin_block"} run function cubend:interaction/resin_block
+execute as @e[type=minecraft:sulfur_cube, tag=!tower_feet] at @s if data entity @s equipment.body{id:"minecraft:chiseled_cinnabar"} run tag @s add tower_feet
+execute as @e[type=minecraft:sulfur_cube] at @s if data entity @s equipment.body{id:"minecraft:chiseled_cinnabar"} if entity @e[type=sulfur_cube, distance=1..1.5, tag=!tower_body, tag=!tower_feet] run function cubend:interaction/chiseled_cinnabar
+execute as @e[type=minecraft:sulfur_cube] at @s if data entity @s equipment.body{id:"minecraft:light_blue_glazed_terracotta"} run function cubend:interaction/light_blue_glazed_terracotta

@@ -1,0 +1,1 @@
+$fill ~ ~-1 ~ ~ ~-1 ~ $(id) replace #cubend:setblock_air

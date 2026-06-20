@@ -1,0 +1,4 @@
+/summon minecraft:sulfur_cube ~ ~ ~ {Tags:["honeycomb_block"]}
+/data modify entity @n[type=minecraft:sulfur_cube] equipment.body set value {id:"minecraft:barrier",count:1}
+
+/data get entity @e[type=minecraft:sulfur_cube, limit=1] equipment.body
